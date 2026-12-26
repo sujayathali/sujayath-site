@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How I Patented Embedded Checkout</title>
+<meta name="description" content="In 2008, paying online meant leaving the merchant&#x27;s site. Two Amazon patents that kept checkout inside the page, an idea that grew into Stripe Elements, Shop Pay and Bolt.">
+<link rel="canonical" href="https://sujayath.com/blog/embedded-checkout.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How I Patented Embedded Checkout">
+<meta property="og:description" content="In 2008, paying online meant leaving the merchant&#x27;s site. Two Amazon patents that kept checkout inside the page, an idea that grew into Stripe Elements, Shop Pay and Bolt.">
+<meta property="og:url" content="https://sujayath.com/blog/embedded-checkout.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=20260809a">
+</head>
+<body>
+<nav class="nav">
+  <a href="../" class="nav-logo">S</a>
+  <div class="nav-links">
+    <a href="../">Writing</a>
+    <a href="../blog/poems.html">Poems</a>
+    <a href="../blog/posts.html">Posts</a>
+    <a href="../about.html">About</a>
+    <a href="/remember/" class="nav-cta">Get the plugin &rarr;</a>
+  </div>
+</nav>
+<div class="page-header">
+  <a href="../" class="back-link">← Back to all posts</a>
+  <h1>How I Patented Embedded Checkout</h1>
+  <div class="page-meta">September 2026 · Startup</div>
+</div>
+<div class="prose">
+<p>Okay, allow me to brag a little today. Please excuse me. :-)</p>
+<p>Today, Silq is the leading embedded-finance platform in Saudi Arabia.</p>
+<p>And I may have been the first to conceive and patent embedded checkout, an early precursor to today’s embedded finance.</p>
+<p>Here is that story.</p>
+<p>In 2008, paying through a third-party payment service such as PayPal typically meant leaving the merchant&#x27;s website. Customers clicked a payment button, were redirected to the payment provider&#x27;s website, authenticated themselves, gave the payment info, and then returned to complete the purchase.</p>
+<p>I was working on Amazon Pay at that time and thought there had to be a better way.</p>
+<p>My idea was to embed checkout within the merchant&#x27;s website instead of redirecting the customer elsewhere.</p>
+<p>The payment provider should be able to present the checkout experience inside the merchant&#x27;s page. Customers should be able to use their stored payment and shipping info, while their sensitive credentials travel directly to the payment provider and remain invisible to the merchant.</p>
+<p>I came up with two ways of achieving this.</p>
+<p>1. Quick Checkout (U.S. Patent No. 10528931)</p>
+<p>The &quot;Quick Checkout&quot; architecture used provider-controlled components embedded within the merchant&#x27;s page. Sensitive information went directly to the provider, rather than passing through the merchant.</p>
+<p>The architectural principle eventually became standard across modern payments:</p>
+<p>- Braintree Hosted Fields uses provider-controlled iFrames, so raw card information never reaches the merchant&#x27;s server.</p>
+<p>- Stripe Elements uses Stripe-hosted components embedded within the merchant&#x27;s checkout, with sensitive card details going directly to Stripe.</p>
+<p>- Adyen similarly embeds provider-managed payment experiences within merchants&#x27; websites.</p>
+<p>2. Instant Checkout (U.S. Patent No. 9324098)</p>
+<p>Instant Checkout took the idea further. The payment provider could recognize the customer through its cookie, retrieve the customer’s default payment and shipping information, and deliver a one-click experience within the merchant’s website.</p>
+<p>That idea also grew into a major category:</p>
+<p>- Bolt created a cross-merchant shopper network offering embedded one-click checkout.</p>
+<p>- Shop Pay made stored payment and shipping info reusable across Shopify merchants.</p>
+<p>- PayPal also allowed customers to complete purchases without leaving the merchant experience.</p>
+<p>Embedded checkout brought payments into the purchasing journey. Embedded financing brings capital into the same journey.</p>
+<p>Both reflect the same conviction: services should appear naturally at the moment of need - not force customers into a separate process.</p>
+<p><em>Originally posted on <a href="https://x.com/sujayath/status/2097554558121820298" target="_blank" rel="noopener">X</a>.</em></p>
+</div>
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Sujayath</p>
+    <a href="https://x.com/sujayath" target="_blank" rel="noopener" class="footer-social">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+  </div>
+</footer>
+</body>
+</html>
